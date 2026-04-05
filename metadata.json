@@ -1,0 +1,5 @@
+{
+  "name": "AI Debate Evidence Finder",
+  "description": "A real-time AI assistant for debaters to find verified evidence, statistics, and quotes using semantic search and Google Search grounding.",
+  "requestFramePermissions": []
+}
